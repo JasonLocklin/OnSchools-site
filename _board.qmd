@@ -1,0 +1,42 @@
+---
+# The defaults for rendering this file alone (the Render button, `quarto render _board.qmd`): the example school's board, from
+# _selector.rds (`just pages`). The site's pages (make_pages.R) set their own.
+params:
+  board: "B67016"   # Huron Perth CDSB
+  # board: "B66095" # the elementary example's board
+  root: "."
+---
+
+```{r}
+#| label: setup
+suppressPackageStartupMessages(library(tidyverse))
+source(file.path(params$root, "R", "setup.R"))
+source(file.path(params$root, "R", "boards.R"))
+source(file.path(params$root, "R", "basemap.R"))
+selector <- read_rds(file.path(params$root, "_selector.rds"))
+board <- filter(selector$boards, board_number == params$board)
+schools <- filter(selector$schools, board_number == params$board) |> arrange(school_name)
+has_outline <- params$board %in% selector$outlines$board_number
+# this page's own source, before the site's list in "Using this data" (_sources.qmd)
+page_sources <- if (has_outline) board_boundaries_source else ""
+```
+
+`r systems[[board$system]]`. Choose a school on the map or from the list.
+`r if (has_outline) "The shaded area is the board's boundary (source [below](#using-this-data))."`
+
+```{r}
+#| label: map
+if (any(!is.na(schools$lon))) board_map(selector, params$board)
+```
+
+```{r}
+#| label: list
+#| results: asis
+# One list per level, schools by name (the board's own order is never by results: README, "Who it is for").
+for (level in sort(unique(schools$school_level))) {
+  at <- filter(schools, school_level == level)
+  cat("\n## ", level, " schools\n\n::: {.school-list}\n\n", sep = "")
+  cat(str_c("- [", at$school_name, "](../schools/", at$school_number, ".html)"), sep = "\n")
+  cat("\n\n:::\n\n")
+}
+```

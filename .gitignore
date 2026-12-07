@@ -1,0 +1,28 @@
+# written by make_pages.R and quarto render
+schools/
+boards/
+board_sections/
+_selector.rds
+_site
+.quarto/
+# inputs downloaded by hand (README.md, Building)
+osm/
+SchoolBoardBoundaries.zip
+*.pmtiles
+.Rhistory
+.Rproj.user
+.RData
+.httr-oauth
+.DS_Store
+.quarto
+
+/.quarto/
+**/*.quarto_ipynb
+
+# written by the scripts of blocks/ (R/block_setup.R)
+objects/
+# rendered alone, with their default params
+/_school.html
+/_school_files/
+/_board.html
+/_board_files/

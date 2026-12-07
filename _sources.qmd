@@ -1,0 +1,67 @@
+```{=html}
+<details class="history" id="using-this-data">
+<summary>Using this data</summary>
+```
+
+`r page_sources`
+
+**Sources (APA)**
+
+Education Quality and Accountability Office. (2026). *EQAO open data* \[Data set\]. <https://www.eqao.com/about-eqao/open-data/>
+
+Ontario Ministry of Education. (2026a). *Licensed child care facilities in Ontario* \[Data set\]. Ontario Data Catalogue.
+<https://data.ontario.ca/dataset/licensed-child-care-facilities-in-ontario>
+
+Ontario Ministry of Education. (2026b). *Ontario public schools enrolment* \[Data set\]. Ontario Data Catalogue.
+<https://data.ontario.ca/dataset/ontario-public-schools-enrolment>
+
+Ontario Ministry of Education. (2026c). *Public schools offering French as a Second Language (FSL) programs* \[Data set\]. Ontario Data
+Catalogue. <https://data.ontario.ca/dataset/public-schools-offering-french-as-a-second-language-fsl-programs>
+
+Ontario Ministry of Education. (2026d). *School board achievements and progress* \[Data set\]. Ontario Data Catalogue.
+<https://data.ontario.ca/dataset/school-board-achievements-and-progress>
+
+Ontario Ministry of Education. (2026e). *School enrolment by grade* \[Data set\]. Ontario Data Catalogue.
+<https://data.ontario.ca/dataset/school-enrolment-by-grade>
+
+Ontario Ministry of Education. (2026f). *School information and student demographics* \[Data set\]. Ontario Data Catalogue.
+<https://data.ontario.ca/dataset/school-information-and-student-demographics>
+
+Ontario Ministry of Education. (2026g). *Specialist High Skills Major (SHSM) Program List* \[Data set\]. Ontario Data Catalogue.
+<https://data.ontario.ca/dataset/specialist-high-skills-major-shsm-program-list>
+
+OpenStreetMap contributors. (2026). *OpenStreetMap* \[Map data\]. <https://www.openstreetmap.org/copyright>
+
+EQAO and the Ministry do not report values of fewer than 10 students.
+
+**Built with**
+
+R Core Team. (2026). *R: A language and environment for statistical computing* (Version 4.6.1) \[Computer software\]. R Foundation for
+Statistical Computing. <https://www.R-project.org/>
+
+Wickham, H. (2016). *ggplot2: Elegant graphics for data analysis*. Springer-Verlag New York. <https://ggplot2.tidyverse.org>
+
+Allaire, J. J., Teague, C., Scheidegger, C., Xie, Y., Dervieux, C., & Woodhull, G. (2026). *Quarto* (Version 1.10) \[Computer software\].
+<https://doi.org/10.5281/zenodo.5960048>
+
+**Copying a chart**
+
+Every chart is a vector image (SVG), sharp at any size: right-click it and choose "Save image as". Where a lower resolution will do, use the
+browser's or the computer's screenshot tool.
+
+**Rights**
+
+This site's text, tables and charts are licensed under
+[Creative Commons Attribution-NonCommercial 4.0](https://creativecommons.org/licenses/by-nc/4.0/) (CC BY-NC 4.0). The source data keeps its
+publishers' terms:
+
+- EQAO's open data and the Ministry's datasets: contains information licensed under the
+  [Open Government Licence – Ontario](https://www.ontario.ca/page/open-government-licence-ontario). EQAO's is
+  [used under licence](https://www.ontario.ca/page/open-government-licence-ontario).
+- The map: © OpenStreetMap contributors, [Open Database License](https://www.openstreetmap.org/copyright).
+
+Questions and attribution: [Jason Locklin](https://Jason.Locklin.science)
+
+```{=html}
+</details>
+```

@@ -1,0 +1,95 @@
+---
+# The defaults for rendering this file alone (the Render button, `quarto render _school.qmd`): one example school, from its blocks
+# (`just build-objects --all 771686`). The site's pages (make_pages.R) set their own.
+params:
+  school: "771686"   # St Anne's Catholic Secondary School
+  # school: "016796" # Oscar Peterson Public School, an elementary example
+  root: "."
+---
+
+```{r}
+#| label: setup
+# Each block is made in advance by a script in blocks/ (README.md, Building); the page only puts it back.
+source(file.path(params$root, "R", "setup.R"))
+source(file.path(params$root, "R", "show_block.R"))
+# "Using this data" (_sources.qmd) lists the school's own pages at the publishers
+page_sources <- read_block("sources")$text
+```
+
+## The school
+
+```{r}
+#| label: local-map
+#| results: asis
+show_block("local-map")
+```
+
+```{r}
+#| label: facts
+#| results: asis
+show_block("facts")
+```
+
+```{r}
+#| label: facts-source
+#| results: asis
+show_block("facts-source")
+```
+
+## The students
+
+```{r}
+#| label: enrolment
+#| results: asis
+show_block("enrolment")
+```
+
+```{r}
+#| label: demographics
+#| results: asis
+show_block("demographics")
+```
+
+```{r}
+#| label: demographics-table
+#| results: asis
+show_block("demographics-table")
+```
+
+## EQAO results
+
+```{r}
+#| label: latest-table
+#| results: asis
+show_block("latest-table")
+```
+
+```{r}
+#| label: achievement
+#| results: asis
+show_block("achievement")
+```
+
+```{r}
+#| label: levels
+#| results: asis
+show_block("levels")
+```
+
+```{r}
+#| label: profile
+#| results: asis
+show_block("profile")
+```
+
+```{r}
+#| label: questionnaire
+#| results: asis
+show_block("questionnaire")
+```
+
+```{r}
+#| label: home
+#| results: asis
+show_block("home")
+```

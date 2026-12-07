@@ -1,0 +1,61 @@
+---
+title: "Ontario schools"
+header: "Ontario Schools"
+---
+
+```{r}
+#| label: setup
+suppressPackageStartupMessages(library(tidyverse))
+source("R/setup.R")
+source("R/boards.R")
+source("R/basemap.R")
+selector <- read_rds("_selector.rds")
+# every school with a page, also those without a place on the map
+numschools <- format(sum(selector$boards$schools), big.mark = ",")
+# this page's own source, before the site's list in "Using this data" (_sources.qmd)
+page_sources <- board_boundaries_source
+```
+
+EQAO and the Ontario Ministry of Education publish detailed information about Ontario's publicly funded schools as open
+data[\*](#using-this-data), under the Open Government Licence – Ontario: assessment results, what students said in EQAO's questionnaires,
+enrolment, programs and who the students are. This site is built from those releases, and provides a quick look-up of detailed data for
+each school in the province.
+
+The site also demonstrates [Quarto](https://quarto.org): an open-source scientific and technical publishing system that can be used to
+produce reproducible, publication-quality articles, presentations, dashboards, websites and a variety of other documents. In this case,
+[R](https://www.r-project.org) and a variety of associated tools (e.g., [ggplot2](https://ggplot2.tidyverse.org)) were used to organize
+the open data as a single ["tidy" dataset](https://tidyr.tidyverse.org/articles/tidy-data.html) and render the pages for
+`r numschools` schools, and publish them as a simple and extremely fast "static" website built of plain files that require no database or
+expensive server to host.
+
+Choose a school board on the map or from the list, then a school, or search for a school by name below or with the search box at the top.
+
+## Choose a board
+
+```{r}
+#| label: map
+province_map(selector)
+```
+
+The shaded areas are the boards' boundaries (sources [below](#using-this-data)). Boards of the four systems cover the same places.
+
+```{r}
+#| label: list
+#| results: asis
+# One list per system, boards by name.
+for (s in intersect(names(systems), selector$boards$system)) {
+  at <- filter(selector$boards, system == s) |> arrange(board_name)
+  cat("\n### ", systems[[s]], "\n\n::: {.board-list}\n\n", sep = "")
+  cat(str_c("- [", at$board_name, "](boards/", at$board_number, ".html)"), sep = "\n")
+  cat("\n\n:::\n\n")
+}
+```
+
+## Find a school
+
+```{r}
+#| label: search
+school_search(selector)
+```
+
+{{< include _sources.qmd >}}

@@ -1,0 +1,53 @@
+project:
+  type: website
+  output-dir: _site
+  render:
+    - index.qmd
+    - about.qmd
+    - boards/*.qmd
+    - schools/*.qmd
+
+website:
+  title: "Ontario schools"
+  # a computer, public domain (svgrepo.com/svg/477108, by Jack Liu)
+  favicon: favicon.svg
+  # EQAO's Intellectual Property Use Policy asks for this notice in highly visible text
+  page-footer:
+    center: "This site is neither affiliated nor associated with EQAO or the Ontario Ministry of Education, and is not approved, endorsed or sponsored by them. Text, tables and charts: [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)."
+  navbar:
+    # the header names the site, its link home, then the page (make_pages.R)
+    title: "{{< meta header >}}"
+    right:
+      - text: About
+        href: about.qmd
+
+brand: _brand.yml
+
+format:
+  html:
+    # Lux, with the site's colours over it (_brand.yml)
+    theme: [lux, brand]
+    # accessibility fixes to the theme (WCAG 2.2 AA)
+    css: styles.css
+    # Text exactly as the sources write it (no curly quotes, no non-breaking space after "St.")
+    from: markdown-smart
+    embed-resources: false
+    fig-format: svg
+    fig-align: center
+    # the page's widths: _brand.yml
+    # gt writes its own HTML tables; Quarto need not parse them again
+    html-table-processing: none
+    toc: true
+    # the pane at the right: the sections and their parts, all open
+    toc-depth: 3
+    toc-expand: true
+    lang: en-CA
+
+knitr:
+  opts_chunk:
+    dev: svglite
+
+execute:
+  echo: false
+  warning: false
+  message: false

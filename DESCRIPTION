@@ -1,0 +1,30 @@
+Package: OntarioSchoolsSite
+Title: Ontario Schools: One Page per School
+Version: 0.1.0
+Authors@R: 
+    person("Jason", "Locklin", , "Jason@Locklin.science", role = c("aut", "cre"))
+Description: A website of one page per Ontario school and school board,
+    built with Quarto from the tables of the OnSchools package.
+License: CC BY-NC 4.0
+Imports: 
+    brotli,
+    DBI,
+    dbplyr,
+    DT,
+    duckdb,
+    fs,
+    ggplot2,
+    ggthemes,
+    gt,
+    htmltools,
+    knitr,
+    mapgl,
+    OnSchools,
+    sf,
+    svglite,
+    tidyverse,
+    yaml
+Remotes: 
+    github::JasonLocklin/OnSchools
+Encoding: UTF-8
+Language: en-CA

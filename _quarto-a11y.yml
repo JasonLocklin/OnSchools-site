@@ -1,0 +1,7 @@
+# Accessibility testing (quarto render --profile a11y): axe-core checks each page against WCAG 2.2 AA in the browser and writes what it
+# finds to the console as JSON, for a test to read. Not in the published site: axe-core is for testing.
+format:
+  html:
+    axe:
+      output: json
+      standard: wcag22aa
