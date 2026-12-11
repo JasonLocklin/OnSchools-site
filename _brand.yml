@@ -1,0 +1,68 @@
+# The site's colours, in one place (brand.yml, read by Quarto for the pages and by R/brand.R for the figures and maps). Lux is the base
+# theme (_quarto.yml); this file sets its text and header colours. Every colour that carries meaning has 3:1 or more against white,
+# text 4.5:1 or more (WCAG 2.2 AA); the figures add a shape to each colour, so colour is never the only cue.
+color:
+  palette:
+    # text
+    text: "#343A40"
+    muted-text: "#5C6166"
+    ink: "#1F1F1F"
+    paper: "#FFFFFF"
+    soft: "#F4F7FA"
+    grid: "#E6E6E6"
+    track: "#D0D0D0"
+    # the header: a dark chalkboard green
+    header: "#2F4540"
+    # the school, its board, the province (thin lines: the board in orange, which the navy and the grey do not look like)
+    school: "#1B4F72"
+    board: "#5B88AE"
+    board-line: "#B35C00"
+    province: "#8A8A8A"
+    # EQAO's achievement levels, light to dark; the answers to a question reuse them
+    level-below-1: "#D8D8D8"
+    level-1: "#F2C38B"
+    level-2: "#E8A06A"
+    level-3: "#7FA7C9"
+    level-4: "#1B4F72"
+    # answers with no good or bad: a ramp of blues, light to dark
+    ramp-1: "#C9D9E8"
+    ramp-2: "#9DB9D4"
+    ramp-3: "#6A93BA"
+    ramp-4: "#3F6E99"
+    ramp-5: "#1B4F72"
+    # the boards' systems: English darker, French lighter; public blue, Catholic green (distinct in every common colour vision)
+    english-public: "#1F5A96"
+    english-catholic: "#2D7550"
+    french-public: "#4A8BC2"
+    french-catholic: "#4E9470"
+    authority: "#333333"
+    # the selector maps' base map (Protomaps' white flavour, the water tinted toward the blues)
+    map-earth: "#FFFFFF"
+    map-water: "#D8E3EA"
+    map-park: "#F3F6F0"
+    map-highway: "#D4D4D4"
+    map-major: "#DEDEDE"
+    map-minor: "#EBEBEB"
+    map-boundary: "#ADADAD"
+    # a school's street map
+    street-local: "#D9D9D9"
+    street-minor: "#B8B8B8"
+    street-major: "#8A8A8A"
+    street-park: "#E4ECDD"
+    street-water: "#CFE0EC"
+    street-label: "#4D4D4D"
+    street-border: "#E0E0E0"
+  foreground: text
+  background: paper
+  secondary: muted-text
+defaults:
+  bootstrap:
+    defaults:
+      # no Google Fonts: a visitor's browser contacts no other site for the font; the system's fonts are used instead
+      web-font-path: "false"
+      navbar-bg: "#2F4540"
+      navbar-fg: "#FFFFFF"
+      # a wider page (Quarto's 800), so that two figures stand side by side comfortably; no left navigation to leave room for
+      grid-sidebar-width: 100px
+      grid-body-width: 1040px
+      grid-margin-width: 240px

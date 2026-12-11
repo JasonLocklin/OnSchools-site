@@ -1,0 +1,44 @@
+/* Lux's captions are light grey (#94999c, 2.9:1 on white); WCAG 2.2 AA needs 4.5:1 for text. */
+figcaption,
+.figure-caption {
+  color: var(--brand-muted-text);
+}
+details.history{margin:1rem 0;padding:.5rem 1rem;border-left:3px solid var(--brand-board);background:var(--brand-soft);color:var(--brand-ink)}
+details.history>summary{cursor:pointer;font-weight:600;color:var(--brand-school)}
+/* on a phone the tables keep every column on the screen, the search box takes the full width, the map legend is hidden */
+@media (max-width:575px){.gt_table{font-size:11.5px!important}.gt_table *{letter-spacing:0!important}.gt_table td,.gt_table th{padding-left:2px!important;padding-right:2px!important}.gt_table th{white-space:normal!important;overflow-wrap:normal}
+  div.dataTables_wrapper div.dataTables_filter label{display:block;white-space:normal;text-align:left}div.dataTables_wrapper div.dataTables_filter input{display:block;width:100%!important;margin:.3rem 0 0!important}.mapboxgl-legend{display:none}}
+
+/* addresses in "Using this data" break at any letter on a narrow screen */
+details.history a{overflow-wrap:anywhere}
+details.history strong{font-weight:700}
+/* the notice EQAO asks for, in the text colour */
+.nav-footer,.nav-footer a{color:var(--brand-ink)!important}
+/* a long address breaks in any table, a number never */
+.gt_table td{overflow-wrap:anywhere}
+.gt_table td.gt_center{overflow-wrap:normal;white-space:nowrap}
+/* the source and date under a figure or table (5.9:1 or more on white) */
+.source{font-size:.8rem;color:var(--brand-muted-text);margin-top:-.5rem}
+.source a{color:var(--brand-muted-text)}
+/* a map's hover name is hidden while a clicked school's or board's pop-up (the one with a close button) is open */
+.maplibregl-map:has(.maplibregl-popup-close-button) .maplibregl-popup:not(:has(.maplibregl-popup-close-button)){display:none}
+/* the questions' figures: in the middle, larger on a wide screen than on a phone */
+.wide-figure img{display:block;margin-left:auto;margin-right:auto}
+@media (min-width:1200px){.wide-figure img{width:720px;max-width:100%;height:auto}}
+@media (min-width:1200px){.history .wide-figure img{width:560px}}
+/* lists of boards and (longer names) of schools: two columns on a wide screen, read down the first and then the second (one list, in order) */
+.board-list li,.school-list li{break-inside:avoid}
+@media (min-width:992px){.board-list ul{columns:2;column-gap:2.5rem}}
+@media (min-width:1200px){.school-list ul{columns:2;column-gap:2.5rem}}
+/* figures side by side only where there is room (Quarto stacks them below 768 pixels) */
+@media (max-width:991.98px){.quarto-layout-row{flex-direction:column}}
+@media (max-width:1199.98px){.history .quarto-layout-row,[id^=who-wrote] .quarto-layout-row{flex-direction:column}}
+/* the street map at the top: not the whole width of a wide page */
+.local-map img{width:100%;height:auto}
+.local-map .source{margin-top:0}
+@media (min-width:992px){.local-map{max-width:80%;margin-left:auto;margin-right:auto}}
+/* the results table's students: fully participating over all, as a small fraction (R/figures.R participants()) */
+.frac{white-space:nowrap}
+.frac sup,.frac sub{font-size:.8em}
+.frac sup{vertical-align:.35em}
+.frac sub{vertical-align:-.15em}
