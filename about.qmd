@@ -1,0 +1,55 @@
+---
+title: "About this site"
+header: "Ontario Schools"
+---
+
+```{r}
+#| label: setup
+source("R/setup.R")
+# the sources of this page are the site's list in "Using this data" (_sources.qmd)
+page_sources <- ""
+```
+
+This site has one page for each publicly funded school in Ontario and one for each school board. A school's page brings together what
+EQAO and the Ontario Ministry of Education publish about the school as open data. It is organized by question, not by source: who the
+students are, how they did on EQAO's assessments, and what they said in EQAO's questionnaires.
+
+## Who it is for
+
+The site is for each school's own community: its students, staff and parents. Staff can use the values in grant applications and in
+program planning, and parent councils can use them to understand their community.
+
+The site informs. It does not rank schools:
+
+- A page shows one school. No page lists schools side by side, ranks them or orders them by results. The lists of schools are in
+  order of name.
+- The board and Ontario appear only as context for the school's own figures.
+- A page shows who the students are before how they did, with the same weight.
+- The wording and the colours are neutral. A change is a number with its sign.
+
+## How to read the numbers
+
+- **The number of students is next to every share.** In a small school, a share can change by many points from one year to the next.
+  One student in a group of 12 is more than 8 points.
+- **"Not reported"** means that EQAO or the Ministry withheld the value. They do not report a value for fewer than 10 students.
+- **The years are school years.** For example, 2024-2025 is the school year that ended in June 2025.
+- **Grade 10 literacy (the OSSLT)** shows the students who wrote the test for the first time, over the fall and spring sittings
+  together. This is the figure that EQAO's reports usually show.
+- **The board's and Ontario's demographic shares** come from OnSchools, not from the Ministry: they are the schools' shares, weighted by
+  each school's enrolment. Ontario's are within 0.35 points of the shares that the Ministry publishes for the province.
+- **Every value in a chart is also in a table**, with its school year and source, so you can quote it.
+
+## The data and the code
+
+The data comes from the R package [OnSchools](https://github.com/JasonLocklin/OnSchools), which gives EQAO's and the Ministry's open
+data as tidy tables. Anyone can use it to answer their own questions. The site is built with R and [Quarto](https://quarto.org). Its
+code is [on GitHub](https://github.com/JasonLocklin/OnSchools-site).
+
+The site uses open data only. It shows no value that appears only on EQAO's or the Ministry's own web pages.
+
+## Accessibility
+
+The site aims to meet the Web Content Accessibility Guidelines (WCAG) 2.2, level AA. Each chart has a text alternative that gives its
+values, and its values are also in a table. Lines and points have their own shapes, so a chart does not depend on colour alone.
+
+{{< include _sources.qmd >}}
