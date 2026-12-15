@@ -41,9 +41,10 @@ The site informs. It does not rank schools:
 
 ## The data and the code
 
-The data comes from the R package [OnSchools](https://github.com/JasonLocklin/OnSchools), which gives EQAO's and the Ministry's open
-data as tidy tables. Anyone can use it to answer their own questions. The site is built with R and [Quarto](https://quarto.org). Its
-code is [on GitHub](https://github.com/JasonLocklin/OnSchools-site).
+This site is a demonstration of the R package [OnSchools](https://OnSchools.data.Locklin.science/), which gives EQAO's and the
+Ministry's open data as tidy tables. The school data on every page comes from OnSchools, and the site needs the package to build.
+Anyone can use OnSchools to answer their own questions. The site is built with R and [Quarto](https://quarto.org). Its code is
+[on GitHub](https://github.com/JasonLocklin/OnSchools-site) and shows how to use OnSchools.
 
 The site uses open data only. It shows no value that appears only on EQAO's or the Ministry's own web pages.
 

@@ -2,7 +2,11 @@
 
 A website with one page per Ontario school and one per school board. A page brings together what EQAO's open data and the Ministry of
 Education's open data say about the school, organized by question rather than by source, with figures where a comparison or a shape is the
-point and tables where exact numbers are. The data comes from the R package [OnSchools](https://github.com/JasonLocklin/OnSchools).
+point and tables where exact numbers are.
+
+The site is a demonstration of the R package [OnSchools](https://OnSchools.data.Locklin.science/) and depends on it: its school
+data comes from OnSchools's tables, and it needs the package to build (`Remotes:` in `DESCRIPTION`). Its code shows how to use
+OnSchools in a real project. The package's code is at [JasonLocklin/OnSchools](https://github.com/JasonLocklin/OnSchools).
 
 ## Who it is for
 
